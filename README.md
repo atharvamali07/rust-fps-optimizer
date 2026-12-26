@@ -2,7 +2,7 @@
 
 # ⚡ RustTools — Ultra-Light FPS Optimizer \ booster & Stutter Fix for Rust
 
-**Under 4 MB executable. Zero background bloat. Dominate 200+ pop raids.**  
+**Under 20 MB executable. Zero background bloat. Dominate 200+ pop raids.**  
 A featherweight Windows utility engineered specifically for the Steam version of **Rust** — loads fresh optimization profiles on launch and exits cleanly when you play.
 
 [📥 **Download RustTools v1.0.0 (.zip)**](https://github.com/atharvamali07/rust-fps-optimizer/releases/download/1.0.0/RustTools.zip) • [📊 **Benchmarks**](#-real-world-impact) • [✨ **Features**](#-key-features) • [🛡️ **Safety & EAC**](#%EF%B8%8F-security--easy-anti-cheat) • [❓ **FAQ**](#-faq)
