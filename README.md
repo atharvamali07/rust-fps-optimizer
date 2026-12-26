@@ -15,7 +15,7 @@ A featherweight Windows utility engineered specifically for the Steam version of
 
 An average counter showing **110 FPS** means nothing if your game freezes for **120 ms** the exact second a rocket hits your base or you turn toward a clan compound. 
 
-**RustTools** doesn't use bloated 300 MB launchers or generic "PC cleaner" gimmicks. Packaged into a **sub-4 MB executable** that dynamically fetches the latest optimization rules on startup, it targets the **three real architectural bottlenecks** of Rust's Unity engine:
+**RustTools** doesn't use bloated 300 MB launchers or generic "PC cleaner" gimmicks. Packaged into a **sub-20 MB executable** that dynamically fetches the latest optimization rules on startup, it targets the **three real architectural bottlenecks** of Rust's Unity engine:
 
 1. **🔄 Unity Garbage Collection (GC) Stutters**  
    Rust allocates memory rapidly on busy servers and periodically pauses the main thread to clean it up—causing rhythmic freezes even when standing still. **RustTools** calculates the exact `gc.buffer` allocation tailored to your physical RAM so collections happen far less often without triggering Windows page-file thrashing.
@@ -64,7 +64,7 @@ An average counter showing **110 FPS** means nothing if your game freezes for **
 
 | Feature | **RustTools** | Generic Boosters *(Razer, etc.)* | Copy-Paste Reddit Guides |
 | :--- | :---: | :---: | :---: |
-| **App Size** | ✅ **< 4 MB** *(Portable)* | ❌ 200–500 MB+ bloat | ✅ N/A |
+| **App Size** | ✅ **< 20 MB** *(Portable)* | ❌ 200–500 MB+ bloat | ✅ N/A |
 | **Dynamic Config Updates on Launch** | ✅ Automatic | ⚠️ Heavy client updates | ❌ Outdated fast |
 | **Rust-Specific `gc.buffer` RAM Calculation** | ✅ Automatic | ❌ None | ⚠️ One-size-fits-all |
 | **Strips Harmful/Placebo Launch Flags** | ✅ Yes | ❌ No | ❌ Usually adds them |
@@ -106,7 +106,7 @@ Yes! RustTools is free to download and use with no hidden subscriptions or paywa
 </details>
 
 <details>
-<summary><b>Why is RustTools.exe under 4 MB?</b></summary>
+<summary><b>Why is RustTools.exe under 20 MB?</b></summary>
 <br>
 RustTools is built without bloated UI frameworks or bundled megabytes of static assets. On startup, it dynamically loads the latest lightweight optimization profiles and rules, keeping the executable fast, portable, and clean.
 </details>
