@@ -5,7 +5,7 @@
 **Under 20 MB executable. Zero background bloat. Dominate 200+ pop raids.**  
 A featherweight Windows utility engineered specifically for the Steam version of **Rust** — loads fresh optimization profiles on launch and exits cleanly when you play.
 
-[📥 **Download RustTools v1.0.0 (.zip)**](https://github.com/atharvamali07/rust-fps-optimizer/releases/download/1.0.0/RustTools.zip) • [📊 **Benchmarks**](#-real-world-impact) • [✨ **Features**](#-key-features) • [🛡️ **Safety & EAC**](#%EF%B8%8F-security--easy-anti-cheat) • [❓ **FAQ**](#-faq)
+[📥 **Download RustTools v1.0.0 (.exe)**](https://github.com/atharvamali07/rust-fps-optimizer/releases/download/1.0.0/RustTools.exe) • [📊 **Benchmarks**](#-real-world-impact) • [✨ **Features**](#-key-features) • [🛡️ **Safety & EAC**](#%EF%B8%8F-security--easy-anti-cheat) • [❓ **FAQ**](#-faq)
 
 </div>
 
@@ -87,7 +87,7 @@ Because **RustTools** is distributed as a pre-built executable, we follow strict
 
 ## 🚀 Quick Start Guide
 
-1. **Download:** Grab [**RustTools.zip (v1.0.0)**](https://github.com/atharvamali07/rust-fps-optimizer/releases/download/1.0.0/RustTools.zip) and extract `RustTools.exe` (`< 4 MB`) to any folder.
+1. **Download:** Grab [**RustTools.exe (v1.0.0)**](https://github.com/atharvamali07/rust-fps-optimizer/releases/download/1.0.0/RustTools.exe) and extract `RustTools.exe` (`< 20 MB`) to any folder.
 2. **Measure Baseline *(Optional)*:** Launch Rust, open the **Benchmark** tab in RustTools, and walk a 2-minute route near a large base to log your current frame times.
 3. **Close Rust & Steam:** Exit both completely *(required so Steam doesn't overwrite your new launch options)*.
 4. **Apply Preset:** Run **RustTools.exe** (it automatically fetches the latest optimization rules on startup), pick **Raid Ready**, review the exact config diff, and hit **Apply**.
